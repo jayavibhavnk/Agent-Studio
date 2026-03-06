@@ -1,0 +1,70 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Space+Mono:ital,wght@0,400;0,700;1,400&display=swap');
+
+@layer base {
+  body {
+    @apply bg-brutCream text-brutDark font-sans;
+  }
+}
+
+@layer components {
+  .brutal-card {
+    @apply border-3 border-brutDark bg-white shadow-brutal rounded-lg;
+  }
+
+  .brutal-btn {
+    @apply border-3 border-brutDark shadow-brutal px-6 py-3 font-bold text-brutDark 
+           transition-all duration-150 active:translate-x-1 active:translate-y-1 
+           active:shadow-none hover:shadow-brutal-hover hover:translate-x-[2px] 
+           hover:translate-y-[2px] rounded-lg cursor-pointer select-none;
+  }
+
+  .brutal-input {
+    @apply border-3 border-brutDark shadow-brutal px-4 py-3 bg-white font-mono 
+           text-sm focus:outline-none focus:shadow-brutal-lg focus:translate-x-[-2px] 
+           focus:translate-y-[-2px] transition-all duration-150 rounded-lg w-full;
+  }
+
+  .brutal-select {
+    @apply border-3 border-brutDark shadow-brutal px-4 py-3 bg-white font-mono 
+           text-sm focus:outline-none focus:shadow-brutal-lg transition-all duration-150 
+           rounded-lg w-full cursor-pointer appearance-none;
+  }
+
+  .border-3 {
+    border-width: 3px;
+  }
+}
+
+@layer utilities {
+  .text-shadow-brutal {
+    text-shadow: 2px 2px 0px rgba(26, 26, 46, 0.3);
+  }
+}
+
+::selection {
+  background-color: #FFE566;
+  color: #1A1A2E;
+}
+
+::-webkit-scrollbar {
+  width: 12px;
+}
+
+::-webkit-scrollbar-track {
+  background: #FFF8E7;
+  border-left: 3px solid #1A1A2E;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #FFE566;
+  border: 3px solid #1A1A2E;
+  border-radius: 0;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #FFA64D;
+}
